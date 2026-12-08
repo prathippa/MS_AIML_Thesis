@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+results/package/
+*.sqlite*
+!results/prospective_budget/eur_budget.sqlite
+!results/prospective_v8/requests.sqlite
+!results/prospective_v8a/requests.sqlite
+.active.lock

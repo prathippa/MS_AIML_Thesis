@@ -1,0 +1,2 @@
+179 passed (pytest -q, run on this package, 7 December 2026)
+31 of 31 thesis claims hold (analysis/thesis_claims.py)
